@@ -123,7 +123,17 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
 }
 ```
 ***
-### 4. Rate generation
+### 6. Scheduler for Rate and CDR generation
+**API**: /scheduler/{command}<br/>
+**URL**: `http://IP_Addr:PORT/{context_name}/scheduler/{command}` <br/>
+**Commands**: start, stop, restart, status, force<br/>
+**Type**: Get <br/>
+**Headers**:  None (OAuth will be integrated in future release)<br/>
+**Parameters** : None<br/>
+**Response Code** : 200<br/>
+**Request** : None<br/>
+***
+### 5. Rate generation
 **API**: /generate/{action}<br/>
 **URL** `http://IP_Addr:PORT/{context_name}/generate/rate` <br/>
 **Type**: Get <br/>
@@ -137,7 +147,7 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
 The rate generation was successful
 ```
 ***
-### 5. CDR generation
+### 6. CDR generation
 **API**: /generate/{action}<br/>
 **URL** `http://IP_Addr:PORT/{context_name}/generate/cdr` <br/>
 **Type**: Get <br/>
@@ -150,4 +160,3 @@ The rate generation was successful
  ```json
 The cdr generation was successful
 ```
-***
