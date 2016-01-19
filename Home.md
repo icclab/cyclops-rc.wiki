@@ -1,5 +1,3 @@
-# API reference guide
-
 ### 1. Rate of a resource
 **API**: /rate <br/>
 **URL** `http://IP_Addr:PORT/{context_name}/rate` <br/>
