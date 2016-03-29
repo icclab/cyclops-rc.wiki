@@ -1,3 +1,9 @@
+# Cyclops RC Wiki
+
+Read Configuration guide for:
+* Variable documentation [configuration file guide](https://github.com/icclab/cyclops-rc/wiki/Configuration-Documentation)
+
+***
 ### 1. Rate of a resource
 **API**: /rate <br/>
 **URL** `http://IP_Addr:PORT/{context_name}/rate` <br/>
