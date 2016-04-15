@@ -14,6 +14,7 @@ InfluxDBPassword=root                    #InfluxDB username
 InfluxDBUsername=root                    #InfluxDB password
 dbName=rc_service                        #Name of the RC database
 eventsDbName=event                       #Name of the event database
+cdrRecord=cdr                            #Name of the CDR record in the database
 ```
 
 Cyclops Endpoints *(Common in all use-cases)*
