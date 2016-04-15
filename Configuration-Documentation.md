@@ -4,7 +4,7 @@
 
 Environment Variable                     *(Common in all use-cases)*
 ```env
-Environment=Openstack                    #This will change depending on the use-case (Openstack, Cloudstack or Events are the currently available options. In new versions this is going to be unified)
+Environment=Openstack                    #This will change depending on the use-case (Openstack, Cloudstack or Event are the currently available options. In new versions this is going to be unified)
 ```
 
 Database Variables *(Common in all use-cases)*
